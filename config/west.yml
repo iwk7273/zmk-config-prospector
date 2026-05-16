@@ -2,16 +2,16 @@ manifest:
   remotes:
     - name: zmkfirmware
       url-base: https://github.com/zmkfirmware
-    - name: prospector
-      url-base: https://github.com/t-ogura
+    - name: iwk7273
+      url-base: https://github.com/iwk7273
   projects:
     - name: zmk
       remote: zmkfirmware
       revision: main
       import: app/west.yml
     - name: prospector-zmk-module
-      remote: prospector
-      revision: v2.2.1
+      remote: iwk7273
+      revision: main
       path: modules/prospector-zmk-module
   self:
     path: config
