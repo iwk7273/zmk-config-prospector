@@ -13,9 +13,11 @@ This repository is the user-owned Prospector Scanner firmware config fork for Me
 
 - Scanner firmware settings live in `config/prospector_scanner.conf`.
 - Touch-mode overrides live in `config/prospector_scanner_touch.conf`.
-- Build artifacts are controlled by `build.yaml`; keep the default three artifacts unless intentionally changing scanner outputs:
+- Meteorite shield (`prospector_meteorite`) carries its own shield-level conf inside `prospector-zmk-module/boards/shields/prospector_meteorite/`; this repo only references it via `build.yaml`.
+- Build artifacts are controlled by `build.yaml`; keep the default artifacts unless intentionally changing scanner outputs:
   - `prospector_scanner`
   - `prospector_scanner_touch`
+  - `prospector_meteorite`
   - `settings_reset`
 - Do not mix this scanner west workspace with `zmk-config-meteorite40`; keyboard and scanner builds use separate manifests.
 
